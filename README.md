@@ -52,6 +52,7 @@ Si tienes recomendaciones, contactos en la isla o quieres colaborar en este proy
 * **Nombre:** Alejandro Pérez Pinzón
 * **Correo electrónico:** [alejandro.perezpinzon@alum.uca.es](mailto:alejandro.perezpinzon@alum.uca.es)
 * **Teléfono móvil:** +34 603 559 954
+* **Campus:** Jerez de la Frontera
 
 ---
 *Proyecto iniciado el 09/12/2026.*
